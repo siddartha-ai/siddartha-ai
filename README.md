@@ -92,10 +92,6 @@ Detecting and tracking small drones in thermal and visible video.
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=siddartha-ai&bg_color=0d1530&color=cbd5e1&line=22d3ee&point=a78bfa&area=true&area_color=22d3ee&hide_border=true" alt="Contribution activity" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siddartha-ai/siddartha-ai/output/snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/siddartha-ai/siddartha-ai/output/snake.svg" alt="Contribution snake" />
